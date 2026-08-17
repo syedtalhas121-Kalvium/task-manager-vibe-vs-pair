@@ -24,6 +24,14 @@ Both versions of the task manager have been successfully built, tested, and depl
 
 ---
 
+## Video Demonstration
+
+A comprehensive 2-3 minute video walkthrough demonstrating both applications running live, explaining the observed differences in development workflows, and providing a final verdict on tool selection based on project requirements.
+
+- **Watch the Video Demo:** [Google Drive Link](https://drive.google.com/file/d/1tdeij-9ZoDbvz84Tli3Sxa1ReGlvDvDd/view?usp=sharing)
+
+---
+
 ## Architecture & Implementation Overview
 
 ### 1. Vibe Version (`/vibe-version`)
